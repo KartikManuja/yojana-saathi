@@ -1,0 +1,20 @@
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Build & Platform Artifacts
+dist/
+dist-ssr/
+.vercel/
+*.log
+
+# Local Vector Store (rebuild with `python index.py`)
+qdrant_db/

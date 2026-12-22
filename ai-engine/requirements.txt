@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+tavily-python
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-qdrant
+qdrant-client
+fastembed
+langgraph
+pypdf
